@@ -14,7 +14,7 @@ import type { Affiliation, ProfileLink } from "@/lib/types";
  */
 
 export const siteConfig = {
-  siteUrl: "https://example-scholar.edu", // PLACEHOLDER: production domain
+  siteUrl: "https://cas.uoregon.edu/directory/profiles/all/aaceroay",
 
   name: {
     en: "Alejandro Acero Ayuda",
@@ -22,8 +22,8 @@ export const siteConfig = {
   },
 
   title: {
-    en: "ABD PhD Candidate in Hispanic Linguistics",
-    es: "Candidato doctoral (ABD) en Lingüística Hispánica",
+    en: "PhD Candidate in Romance Languages",
+    es: "Doctorado en Lenguas Romances",
   },
 
   specialization: {
@@ -32,18 +32,18 @@ export const siteConfig = {
   },
 
   institution: {
-    en: "[Department of Linguistics, University Name]", // PLACEHOLDER
-    es: "[Departamento de Lingüística, Nombre de la Universidad]", // PLACEHOLDER
+    en: "Schnitzer School of Global Studies and Languages, University of Oregon",
+    es: "Schnitzer School of Global Studies and Languages, Universidad de Oregón",
   },
 
   region: {
-    en: "United States", // PLACEHOLDER — general region only, no home address
-    es: "Estados Unidos",
+    en: "Eugene, Oregon (United States)",
+    es: "Eugene, Oregon, (Estados Unidos)",
   },
 
-  email: "scholar@example.edu", // PLACEHOLDER
+  email: "aaceroay@uoregon.edu",
 
-  orcid: "https://orcid.org/0000-0000-0000-0000", // PLACEHOLDER
+  orcid: "https://orcid.org/0000-0002-1193-3629",
 
   jobMarketStatus: {
     en: "On the 2026–2027 academic job market",
@@ -56,38 +56,44 @@ export const siteConfig = {
 
 export const profileLinks: ProfileLink[] = [
   { label: "ORCID", href: siteConfig.orcid, enabled: true },
-  { label: "Google Scholar", href: "https://scholar.google.com/citations?user=PLACEHOLDER", enabled: true },
-  { label: "Institutional profile", href: "https://example.edu/people/placeholder", enabled: true },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/placeholder", enabled: true },
-  { label: "ResearchGate", href: "https://www.researchgate.net/profile/placeholder", enabled: false },
-  { label: "Academia.edu", href: "https://independent.academia.edu/placeholder", enabled: false },
-  { label: "Bluesky", href: "https://bsky.app/profile/placeholder.bsky.social", enabled: true },
-  { label: "GitHub", href: "https://github.com/placeholder", enabled: false },
-  { label: "OSF", href: "https://osf.io/placeholder", enabled: true },
+  { label: "GitHub", href: "https://github.com/Aaceroay/", enabled: true },
   { label: "Email", href: `mailto:${siteConfig.email}`, enabled: true },
+  { label: "Institutional profile", href: "https://cas.uoregon.edu/directory/profiles/all/aaceroay", enabled: true },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/alejandroaceroayuda/", enabled: true },
+  { label: "Academia.edu", href: "https://unizar.academia.edu/AlejandroAceroAyuda", enabled: true },
 ];
 
 export const affiliations: Affiliation[] = [
   {
-    name: "[Sociolinguistics Research Group, University Name]", // PLACEHOLDER
+    name: "Project e-Telling (Co-Founder & Executive Director)",
+    type: "community-organization",
+    url: "https://humanities.ufl.edu/award-recipients/public-humanities-programs/",
+  },
+  {
+    name: "Sociolinguistics Oregon Lab - SOL, University of Oregon",
     type: "research-group",
   },
   {
-    name: "American Association for Applied Linguistics (AAAL)",
+    name: "Advising & Student Success - UO Hispanic-Serving Research Institution (HSRI)",
+    type: "research-group",
+    url: "https://blogs.uoregon.edu/uohsi/",
+  },
+  {
+    name: "American Council on the Teaching of Foreign Languages (ACTFL)",
     type: "professional-association",
-    url: "https://www.aaal.org/",
+    url: "https://actfl.org",
   },
   {
-    name: "American Association of Teachers of Spanish and Portuguese (AATSP)",
+    name: "Hungarian Association of Spanish Teachers (AHPE)",
     type: "professional-association",
-    url: "https://www.aatsp.org/",
   },
   {
-    name: "[Center for Heritage Languages, University Name]", // PLACEHOLDER
-    type: "academic-center",
+    name: "Modern Language Association (MLA) – LLC Sephardic Discussion Group Executive Committee",
+    type: "professional-association",
+    url: "https://mla.org",
   },
   {
-    name: "[Local Spanish Heritage-Language Community Initiative]", // PLACEHOLDER
+    name: "Ladinokomunita (Judeo-Spanish Community)",
     type: "community-organization",
   },
 ];
