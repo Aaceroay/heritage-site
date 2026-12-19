@@ -14,7 +14,7 @@ import type { Affiliation, ProfileLink } from "@/lib/types";
  */
 
 export const siteConfig = {
-  siteUrl: "https://vercel.app",
+  siteUrl: "aceroresume.vercel.app",
 
   name: {
     en: "Alejandro Acero Ayuda",
@@ -23,7 +23,7 @@ export const siteConfig = {
 
   title: {
     en: "PhD Candidate in Romance Languages",
-    es: "Cadidato doctoral en Lenguas Romances",
+    es: "Candidato doctoral en Lenguas Romances",
   },
 
   specialization: {
