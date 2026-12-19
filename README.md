@@ -1,7 +1,7 @@
 # Academic website \u2014 Spanish heritage-language sociolinguist
 
-A bilingual (English/Spanish), accessible, SEO-optimized academic website built for
-an ABD PhD candidate in Applied Linguistics on the 2026\u20132027 job market,
+This is my bilingual (English/Spanish), accessible, SEO-optimized academic website built as a sample for
+an ABD PhD candidate in Applied Linguistics on the current job market,
 specializing in the sociolinguistics of Spanish as a heritage language in the
 United States.
 
