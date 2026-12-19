@@ -91,10 +91,11 @@ export const dissertation = {
         "Ofrece implicaciones curriculares concretas y una herramienta abierta de autoevaluación de CLA como modelo para programas de ELH a nivel nacional.",
     },
     chapters: [
-      { title: "Introducción y Marco Teórico", status: "completado" },
-      { title: "Revisión de la Literatura", status: "completado" },
-      { title: "Metodología y Diseño de la Investigación", status: "completado" },
-      { title: "Resultados: Evaluación Longitudinal de CLA, Narrativas e Ideologías de los SHL Alumni", status: "en progreso" },
-      { title: "Discusión, Implicaciones Pedagógicas y Conclusiones", status: "en progreso" },
+      { title: "Introducción y Marco Teórico", status: "complete" },
+      { title: "Revisión de la Literatura", status: "complete" },
+      { title: "Metodología y Diseño de la Investigación", status: "complete" },
+      { title: "Resultados: Evaluación Longitudinal de CLA, Narrativas e Ideologías de los SHL Alumni", status: "in progress" },
+      { title: "Discusión, Implicaciones Pedagógicas y Conclusiones", status: "in progress" },
     ],
-  },
+  };
+
