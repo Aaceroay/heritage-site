@@ -18,9 +18,9 @@ export const dissertation = {
     expectedCompletion: "Spring, 2027",
     institution: "University of Oregon",
     advisor: "Dr. Sergio Loza",
-    committee: ["Dr. Sergio Loza (Chair)", "Dr. Devin Grammon", "Dr. Edward Olivos", "Dr. Diego Pascual y Cabo],
+    committee: ["Dr. Sergio Loza (Chair)", "Dr. Devin Grammon", "Dr. Edward Olivos", "Dr. Diego Pascual y Cabo"],
     abstract:
-      "Sample placeholder abstract: this dissertation examines intergenerational variation in Spanish heritage speech in the United States, combining variationist sociolinguistic methods with community-based participatory research to document how structural variation indexes identity and belonging across three generations of a single speech community.",
+      "This longitudinal, mixed-methods dissertation examines the long-term effects of Critical Language Awareness (CLA) instruction on former Spanish heritage language (SHL) learners. By tracking alumni's linguistic practices, identity construction, and language attitudes years after completing CLA-informed courses, this research evaluates how critical pedagogy fosters enduring critical awareness and equips alumni to resist linguistic stigmatization and attrition.",
     researchQuestions: [
       "How do Spanish heritage language (SHL) alumni perceive the overall impact of the SHL program on their educational experiences, and which specific lessons or curricular activities remain most meaningful to them?",
       "What language ideologies do alumni express toward their own Spanish varieties and those of others, and how do those perspectives connect to the Critical Language Awareness (CLA) content learned in the program?",
