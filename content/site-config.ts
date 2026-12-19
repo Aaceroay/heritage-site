@@ -14,7 +14,7 @@ import type { Affiliation, ProfileLink } from "@/lib/types";
  */
 
 export const siteConfig = {
-  siteUrl: "https://cas.uoregon.edu/directory/profiles/all/aaceroay",
+  siteUrl: "https://vercel.app",
 
   name: {
     en: "Alejandro Acero Ayuda",
@@ -23,7 +23,7 @@ export const siteConfig = {
 
   title: {
     en: "PhD Candidate in Romance Languages",
-    es: "Doctorado en Lenguas Romances",
+    es: "Cadidato doctoral en Lenguas Romances",
   },
 
   specialization: {
