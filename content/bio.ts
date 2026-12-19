@@ -97,5 +97,6 @@ export const dissertation = {
       { title: "Resultados: Evaluación Longitudinal de CLA, Narrativas e Ideologías de los SHL Alumni", status: "in progress" },
       { title: "Discusión, Implicaciones Pedagógicas y Conclusiones", status: "in progress" },
     ],
-  };
+  },
+};
 
