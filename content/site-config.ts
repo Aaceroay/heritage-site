@@ -17,18 +17,18 @@ export const siteConfig = {
   siteUrl: "https://example-scholar.edu", // PLACEHOLDER: production domain
 
   name: {
-    en: "[FULL NAME]", // PLACEHOLDER
-    es: "[NOMBRE COMPLETO]", // PLACEHOLDER
+    en: "Alejandro Acero Ayuda",
+    es: "Alejandro Acero Ayuda",
   },
 
   title: {
-    en: "ABD PhD Candidate in Applied Linguistics",
-    es: "Candidata/o doctoral (ABD) en Lingüística Aplicada",
+    en: "ABD PhD Candidate in Hispanic Linguistics",
+    es: "Candidato doctoral (ABD) en Lingüística Hispánica",
   },
 
   specialization: {
-    en: "Sociolinguistics of Spanish as a heritage language in the United States",
-    es: "Sociolingüística del español como lengua de herencia en Estados Unidos",
+    en: "Hispanic Sociolinguistics, Heritage Language Pedagogy, and AI/ Digital Humanities",
+    es: "Sociolingüística del español, pedagogía de lenguas de herencia e inteligencia artificial (IA) / humanidades digitales",
   },
 
   institution: {
